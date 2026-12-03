@@ -6,14 +6,14 @@
 <meta name="theme-color" content="#0D0D0D">
 
 <title>Sensoy Sports Management | FIBA Licensed Basketball Agent</title>
-<meta name="description" content="International basketball agency specializing in player representation, international placement, and contract negotiation. Based in the United States.">
+<meta name="description" content="Kamil Murat Sensoy is a FIBA-licensed basketball agent in New Jersey, USA, offering player representation, overseas placement, and contract negotiation.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.sensoysm.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sensoy Sports Management">
 <meta property="og:title" content="Sensoy Sports Management | FIBA Licensed Basketball Agent">
-<meta property="og:description" content="International basketball agency specializing in player representation, international placement, and contract negotiation. Based in the United States.">
+<meta property="og:description" content="Kamil Murat Sensoy is a FIBA-licensed basketball agent in New Jersey, USA, offering player representation, overseas placement, and contract negotiation.">
 <meta property="og:url" content="https://www.sensoysm.com/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://www.sensoysm.com/favicon-512.png">
@@ -96,10 +96,16 @@
     text-align: center;
   }
 
-  .brand{
+  .brand,
+  .brand-heading{
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+
+  .brand-heading{
+    width: 100%;
+    margin: 0;
   }
 
   .mark{
@@ -139,6 +145,7 @@
   }
 
   .credential-title{
+    margin: 0;
     color: var(--gold);
     font-size: 0.825rem;
     line-height: 1.125rem;
@@ -288,12 +295,14 @@
       <header class="brand">
         <img class="mark" src="logo.png" width="416" height="460"
              alt="Sensoy Sports Management" fetchpriority="high">
-        <h1 class="wordmark">SENSOY</h1>
-        <p class="tagline">SPORTS MANAGEMENT</p>
+        <h1 class="brand-heading">
+          <span class="wordmark">SENSOY</span>
+          <span class="tagline">SPORTS MANAGEMENT</span>
+        </h1>
       </header>
 
       <div class="credential">
-        <p class="credential-title">FIBA LICENSED BASKETBALL AGENT</p>
+        <h2 class="credential-title">FIBA LICENSED BASKETBALL AGENT</h2>
         <a class="license-link" href="https://about.fiba.basketball/en/search/agents"
            target="_blank" rel="noopener noreferrer"
            aria-label="License No. 2016504215, verify in the official FIBA agent directory (opens in a new tab)">
