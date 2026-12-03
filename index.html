@@ -104,7 +104,12 @@
     line-height: 1.5;
   }
 
-  .credential-title{ color: var(--gold); }
+  .credential-title{
+    color: var(--gold);
+    font-size: 0.825rem;
+    line-height: 1.125rem;
+    letter-spacing: 0.1425rem;
+  }
 
   .license-link,
   .email{
@@ -142,6 +147,11 @@
     transition: color 160ms ease;
   }
 
+  .social .icon{
+    transform: scale(1.2);
+    transform-origin: center;
+  }
+
   .icon{
     display: block;
     flex: none;
@@ -175,13 +185,17 @@
     line-height: 1.35;
   }
 
-  .service-list .icon{ color: var(--gold); }
+  .service-list .icon{
+    color: var(--gold);
+    transform: scale(1.15);
+    transform-origin: center;
+  }
 
   .footer{ padding-top: 23px; }
   .location{ color: var(--muted); }
 
   .email{
-    color: var(--ink);
+    color: var(--gold);
     font-size: 0.9375rem;
   }
 
@@ -218,6 +232,10 @@
     .services{ margin-top: 16px; }
     .service-list{ padding-block: 20px; }
     .footer{ padding-top: 19px; }
+  }
+
+  @media (min-width: 20rem) and (max-width: 340px){
+    .credential-title{ margin-inline: -0.625rem; }
   }
 
   @media (max-width: 420px){
